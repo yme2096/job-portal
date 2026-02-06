@@ -1,0 +1,2 @@
+// authMiddleware.js
+
